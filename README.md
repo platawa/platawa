@@ -6,6 +6,4 @@ I completed my Master's with [Dr. Feng Zhang](https://zlab.bio) at the [Broad In
 
 Previously, I have interned in [the AI Division @ Eli Lilly & Company](https://www.lilly.com/), the Genetics Department @ [MD Anderson Cancer Center](https://www.mdanderson.org/), and [Dianox](https://www.dianox.com/) (AI-powered biotech startup in Denmark).
 
-[Publications](https://platawa.github.io/#publications) · [CV](https://platawa.github.io/cv/) · [Google Scholar](https://scholar.google.com/citations?user=nbd-_5AAAAAJ) · [Website](https://platawa.github.io/)
-
-[X](https://x.com/parilatawa) · [LinkedIn](https://www.linkedin.com/in/paridhilatawa/) · [Email](mailto:platawa@mit.edu)
+[LinkedIn](https://www.linkedin.com/in/paridhilatawa/) · [Website](https://platawa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=nbd-_5AAAAAJ) · [X](https://x.com/parilatawa)
